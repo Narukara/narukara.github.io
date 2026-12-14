@@ -1,6 +1,6 @@
 # Narukara
 
-[narukara.github.io](https://narukara.github.io/) 的源代码。站点收录个人博客与网页工具。
+[narukara.link](https://narukara.link/) 的源代码。站点收录个人博客与网页工具。
 
 基于 [AstroPaper](https://github.com/satnaing/astro-paper) 构建，通过 GitHub Actions 部署到 GitHub Pages。
 

@@ -2,7 +2,7 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    url: "https://narukara.github.io/",
+    url: "https://narukara.link/",
     title: "Narukara",
     author: "Narukara",
     profile: "https://github.com/narukara",
